@@ -5,7 +5,7 @@
 @foreach ($posts as $post)
     <article>
         <h2>{{ $post->title }}</h2>
-        <p>{{ $post->excerp() }}</p>
+        <p>{{ $post->sumary() }}</p>
 
         @if ($post->status === \App\Enums\PostStatus::Publishd)
             <span>Live</span>

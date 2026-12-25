@@ -13,7 +13,7 @@ class Post extends Model
         return ['status' => PostStatus::class];
     }
 
-    public function excerpt(): string
+    public function summary(): string
     {
         return mb_substr($this->body, 0, 100);
     }

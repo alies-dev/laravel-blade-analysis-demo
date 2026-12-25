@@ -9,4 +9,4 @@
 @endif
 
 <h1>{{ $titel }}</h1>
-<p>{{ $post->excerpt() }}</p>
+<p>{{ $post->summary() }}</p>

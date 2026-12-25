@@ -28,7 +28,7 @@ vendor/bin/psalm-laravel analyze --blade --show-info=true | grep -A1 MissingView
 |---|---|---|
 | `resources/views/posts/index.blade.php` | `{!! $search !!}` prints request input (XSS) | `TaintedHtml` |
 | `resources/views/posts/index.blade.php` | `PostStatus::Publishd` does not exist | `UndefinedConstant` |
-| `resources/views/posts/index.blade.php` | `$post->excerp()` does not exist | `UndefinedMagicMethod`, after `blade:annotate` |
+| `resources/views/posts/index.blade.php` | `$post->sumary()` does not exist | `UndefinedMagicMethod`, after `blade:annotate` |
 | `resources/views/posts/archive.blade.php` | `PostStatus::Archived` does not exist, and no `view()` call renders this template | `UndefinedConstant` |
 | `app/Http/Controllers/PostController.php` | `preview()` passes `previev` instead of `preview` | `MissingViewData`, experimental |
 | `resources/views/posts/show.blade.php` | `$titel` is never passed | Not reported yet ([issue](https://github.com/psalm/psalm-plugin-laravel/issues/1827)) |
